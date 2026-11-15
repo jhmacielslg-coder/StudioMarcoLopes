@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #08080a;
+  --bg-secondary: #0f1014;
+  --bg-card: rgba(22, 23, 28, 0.75);
+  --red-primary: #e50914;
+  --red-neon: #ff1e27;
+  --border-neon: rgba(255, 30, 39, 0.55);
+  --shadow-neon: 0 0 20px rgba(229, 9, 20, 0.25);
+  --shadow-neon-hover: 0 12px 32px rgba(229, 9, 20, 0.48), 0 0 24px rgba(255, 30, 39, 0.45);
+  --text-primary: #ffffff;
+  --text-secondary: #a0a4b0;
+  --whatsapp-green: #25d366;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  font-family: var(--font-inter), sans-serif;
+}
+
+@keyframes whatsappPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.65), 0 8px 24px rgba(0, 0, 0, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgba(37, 211, 102, 0), 0 8px 24px rgba(0, 0, 0, 0.6);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0), 0 8px 24px rgba(0, 0, 0, 0.6);
+  }
+}
+
+.whatsapp-float-pulse {
+  animation: whatsappPulse 2.4s infinite cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.neon-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-neon);
+  box-shadow: var(--shadow-neon);
+  transition: all 0.3s ease;
+}
+
+.neon-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--red-neon);
+  box-shadow: var(--shadow-neon-hover);
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Studio Marco Lopes Premium",
+  "description": "Orientação técnica e segura em Formosa com o Personal Trainer Marco Lopes (CREF 014194/GO). Treinamento personalizado, hipertrofia, emagrecimento, consultoria e programa 60+.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

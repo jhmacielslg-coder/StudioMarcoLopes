@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Marco Lopes Premium | Personal Trainer em Formosa - GO (CREF 014194/GO)</title>
+  <meta name="description" content="Orientação técnica e segura em Formosa com o Personal Trainer Marco Lopes (CREF 014194/GO). Até 4 alunos por horário, zero filas e 100% correção postural." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-primary: #08080a;
+      --bg-secondary: #0f1014;
+      --bg-card: rgba(22, 23, 28, 0.75);
+      --red-primary: #e50914;
+      --red-neon: #ff1e27;
+      --border-neon: 1px solid rgba(255, 30, 39, 0.55);
+      --shadow-neon: 0 0 20px rgba(229, 9, 20, 0.25);
+      --shadow-neon-hover: 0 12px 32px rgba(229, 9, 20, 0.45), 0 0 26px rgba(255, 30, 39, 0.45);
+      --text-primary: #ffffff;
+      --text-secondary: #a0a4b0;
+      --whatsapp-green: #25d366;
+      --container-width: 1240px;
+      --transition-default: all 0.3s ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.5;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition-default);
+    }
+
+    img, svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-width);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ==========================================================================
+       1. HEADER FIXO (GLASSMORPHISM - SEM MENU HAMBÚRGUER NO MOBILE)
+       ========================================================================== */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: rgba(12, 13, 16, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      transition: var(--transition-default);
+    }
+
+    .site-header.scrolled {
+      background: rgba(8, 8, 10, 0.94);
+      border-bottom-color: rgba(255, 30, 39, 0.35);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.7);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 78px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-logo img {
+      height: 54px;
+      width: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 10px rgba(229, 9, 20, 0.35));
+      transition: var(--transition-default);
+    }
+
+    .brand-logo:hover img {
+      transform: scale(1.03);
+      filter: drop-shadow(0 4px 16px rgba(255, 30, 39, 0.55));
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: #d8dce6;
+      white-space: nowrap;
+      position: relative;
+      padding: 6px 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--red-neon);
+      box-shadow: 0 0 8px var(--red-neon);
+      transition: var(--transition-default);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--text-primary);
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      width: 100%;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-shrink: 0;
+    }
+
+    .btn-fale-conosco {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, var(--red-neon) 0%, var(--red-primary) 100%);
+      color: var(--text-primary);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 11px 22px;
+      border-radius: 7px;
+      box-shadow: 0 0 18px rgba(229, 9, 20, 0.45);
+      white-space: nowrap;
+      transition: var(--transition-default);
+    }
+
+    .btn-fale-conosco:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(255, 30, 39, 0.65);
+    }
+
+    .header-phone-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      white-space: nowrap;
+    }
+
+    .whatsapp-header-icon {
+      width: 28px;
+      height: 28px;
+      color: var(--whatsapp-green);
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 8px rgba(37, 211, 102, 0.4));
+    }
+
+    .header-phone-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .header-phone-number {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--text-primary);
+      letter-spacing: 0.01em;
+    }
+
+    .header-phone-hours {
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       2. SEÇÃO HERO
+       ========================================================================== */
+    .hero-section {
+      position: relative;
+      padding-top: 78px;
+      min-height: 620px;
+      background: radial-gradient(circle at 72% 42%, rgba(229, 9, 20, 0.22) 0%, rgba(8, 8, 10, 0.96) 62%), var(--bg-primary);
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .hero-bg-Wrapper {
+      position: absolute;
+      top: 78px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-bg-image {
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 74%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 76% top;
+      mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.35) 18%, rgba(0, 0, 0, 1) 42%);
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.35) 18%, rgba(0, 0, 0, 1) 42%);
+      filter: contrast(1.06) saturate(1.08);
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, #08080a 0%, #08080a 36%, rgba(8, 8, 10, 0.78) 54%, rgba(8, 8, 10, 0.15) 78%, rgba(8, 8, 10, 0.65) 100%),
+        linear-gradient(180deg, rgba(8, 8, 10, 0.4) 0%, transparent 25%, transparent 78%, #0f1014 100%);
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: center;
+      gap: 32px;
+      padding: 58px 0 54px;
+    }
+
+    .hero-content {
+      max-width: 620px;
+    }
+
+    .hero-headline {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      text-transform: uppercase;
+      font-size: clamp(2.45rem, 4.5vw, 3.85rem);
+      line-height: 1.03;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+      margin-bottom: 18px;
+      text-shadow: 0 6px 28px rgba(0, 0, 0, 0.85);
+    }
+
+    .hero-headline .highlight {
+      color: var(--red-primary);
+      text-shadow: 0 0 28px rgba(229, 9, 20, 0.48);
+    }
+
+    .hero-subheadline {
+      font-size: clamp(1rem, 1.35vw, 1.18rem);
+      color: #d5d8e2;
+      font-weight: 400;
+      line-height: 1.48;
+      margin-bottom: 28px;
+      max-width: 540px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 42px;
+    }
+
+    .btn-primary-red {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(180deg, var(--red-neon) 0%, var(--red-primary) 100%);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 13px 24px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 90, 95, 0.5);
+      box-shadow: 0 0 24px rgba(229, 9, 20, 0.48);
+      transition: var(--transition-default);
+      white-space: nowrap;
+    }
+
+    .btn-primary-red:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-neon-hover);
+    }
+
+    .btn-secondary-glass {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(22, 23, 28, 0.72);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 13px 24px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      cursor: pointer;
+      transition: var(--transition-default);
+      white-space: nowrap;
+    }
+
+    .btn-secondary-glass:hover {
+      transform: translateY(-4px);
+      border-color: var(--red-neon);
+      box-shadow: var(--shadow-neon);
+      background: rgba(32, 34, 42, 0.88);
+    }
+
+    .hero-stats-bar {
+      display: grid;
+      grid-template-columns: repeat(3, auto);
+      align-items: start;
+      justify-content: start;
+      gap: 28px;
+    }
+
+    .stat-item {
+      position: relative;
+      padding-right: 28px;
+      border-right: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .stat-item:last-child {
+      padding-right: 0;
+      border-right: none;
+    }
+
+    .stat-value {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.9rem, 2.8vw, 2.55rem);
+      line-height: 1.05;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-value.red {
+      color: var(--red-primary);
+      text-shadow: 0 0 18px rgba(229, 9, 20, 0.35);
+    }
+
+    .stat-value.white {
+      color: var(--text-primary);
+    }
+
+    .stat-value .stat-accent {
+      color: var(--red-primary);
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: #c5c9d4;
+      line-height: 1.32;
+      white-space: pre-line;
+    }
+
+    .hero-visual-spacer {
+      min-height: 440px;
+    }
+
+    /* ==========================================================================
+       3. SEÇÃO NOSSOS PROGRAMAS (#treinos)
+       ========================================================================== */
+    .section-programas {
+      background: linear-gradient(180deg, #13151a 0%, #101217 100%);
+      padding: 46px 0 38px;
+    }
+
+    .section-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .section-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.5rem, 2.2vw, 1.95rem);
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .section-action-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--red-neon);
+      white-space: nowrap;
+    }
+
+    .section-action-link:hover {
+      color: #ff5158;
+      transform: translateX(4px);
+    }
+
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .program-card {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: var(--border-neon);
+      box-shadow: var(--shadow-neon);
+      transition: var(--transition-default);
+      height: 255px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .program-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--red-neon);
+      box-shadow: var(--shadow-neon-hover);
+    }
+
+    .program-card-media {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      height: 195px;
+      z-index: 1;
+      transition: transform 0.45s ease;
+    }
+
+    .program-card:hover .program-card-media {
+      transform: scale(1.05);
+    }
+
+    .program-card-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background: linear-gradient(180deg, rgba(8, 8, 10, 0) 0%, rgba(8, 8, 10, 0.18) 46%, rgba(8, 8, 10, 0.94) 74%, #08080a 100%);
+    }
+
+    .program-card-body {
+      position: relative;
+      z-index: 3;
+      padding: 18px 18px 16px;
+    }
+
+    .program-card-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      line-height: 1.2;
+    }
+
+    .program-card-subtitle {
+      font-size: 0.85rem;
+      color: #c2c6d1;
+      font-weight: 400;
+    }
+
+    /* ==========================================================================
+       4. FAIXA DIFERENCIAL ÚNICO (#diferencial)
+       ========================================================================== */
+    .section-diferencial {
+      background: #101217;
+      padding: 12px 0 46px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .diferencial-kicker {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #9ba0ae;
+      margin-bottom: 22px;
+    }
+
+    .diferencial-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      align-items: center;
+    }
+
+    .diferencial-block {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      transition: var(--transition-default);
+    }
+
+    .diferencial-block:hover {
+      transform: translateY(-6px);
+      background: rgba(22, 23, 28, 0.65);
+      box-shadow: var(--shadow-neon);
+    }
+
+    .diferencial-icon-circle {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #ff2b33 0%, #d90712 70%, #9e040c 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 0 24px rgba(229, 9, 20, 0.55);
+      border: 1px solid rgba(255, 120, 120, 0.45);
+    }
+
+    .diferencial-icon-circle svg {
+      width: 32px;
+      height: 32px;
+      color: #ffffff;
+    }
+
+    .diferencial-text h3 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 1.32rem;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+      line-height: 1.2;
+    }
+
+    .diferencial-text p {
+      font-size: 0.9rem;
+      color: #c2c6d0;
+      line-height: 1.35;
+    }
+
+    /* ==========================================================================
+       5. SEÇÃO APP EXCLUSIVO (#app)
+       ========================================================================== */
+    .section-app {
+      position: relative;
+      background:
+        radial-gradient(circle at 24% 55%, rgba(229, 9, 20, 0.28) 0%, rgba(229, 9, 20, 0.08) 32%, transparent 62%),
+        linear-gradient(90deg, #09090c 0%, #120b0d 35%, #0b0c10 100%);
+      padding: 44px 0;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .app-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .phones-showcase {
+      position: relative;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      perspective: 1100px;
+    }
+
+    .phone-mockup {
+      position: relative;
+      width: 196px;
+      height: 330px;
+      border-radius: 30px;
+      background: linear-gradient(145deg, #2d3039 0%, #101216 48%, #262932 100%);
+      padding: 7px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85), 0 0 28px rgba(229, 9, 20, 0.22);
+      border: 1.5px solid rgba(255, 255, 255, 0.24);
+      transition: var(--transition-default);
+    }
+
+    .phone-left {
+      transform: translateX(18px) translateY(14px) rotate(-13deg) rotateY(16deg);
+      z-index: 2;
+    }
+
+    .phone-right {
+      transform: translateX(-16px) translateY(20px) rotate(9deg) rotateY(-14deg);
+      z-index: 3;
+    }
+
+    .phones-showcase:hover .phone-left {
+      transform: translateX(10px) translateY(6px) rotate(-15deg) rotateY(14deg);
+      box-shadow: var(--shadow-neon-hover);
+    }
+
+    .phones-showcase:hover .phone-right {
+      transform: translateX(-8px) translateY(10px) rotate(11deg) rotateY(-12deg);
+      box-shadow: var(--shadow-neon-hover);
+    }
+
+    .phone-screen {
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at 50% 48%, rgba(229, 9, 20, 0.2) 0%, #050507 72%);
+      border-radius: 24px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .phone-notch {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 58px;
+      height: 15px;
+      background: #000000;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .phone-screen img {
+      width: 92%;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 16px rgba(229, 9, 20, 0.45));
+    }
+
+    .app-copy {
+      max-width: 580px;
+    }
+
+    .app-kicker {
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: #b4b8c5;
+      margin-bottom: 4px;
+    }
+
+    .app-title {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: clamp(2rem, 3.2vw, 2.75rem);
+      color: var(--text-primary);
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .app-description {
+      font-size: 1rem;
+      color: #d2d6e0;
+      margin-bottom: 24px;
+    }
+
+    .store-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .store-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #07080a;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 8px;
+      padding: 8px 16px;
+      min-width: 150px;
+      transition: var(--transition-default);
+    }
+
+    .store-badge:hover {
+      transform: translateY(-4px);
+      border-color: var(--red-neon);
+      box-shadow: var(--shadow-neon);
+    }
+
+    .store-badge svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    .store-badge-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .store-badge-small {
+      font-size: 0.65rem;
+      color: #b7bbc7;
+      letter-spacing: 0.02em;
+    }
+
+    .store-badge-large {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text-primary);
+    }
+
+    /* ==========================================================================
+       6. SEÇÃO RESULTADOS REAIS (#depoimentos)
+       ========================================================================== */
+    .section-depoimentos {
+      background: linear-gradient(180deg, #121419 0%, #0e1014 100%);
+      padding: 46px 0 54px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .testimonial-card {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 16px;
+      border-radius: 12px;
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: var(--border-neon);
+      box-shadow: var(--shadow-neon);
+      transition: var(--transition-default);
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--red-neon);
+      box-shadow: var(--shadow-neon-hover);
+    }
+
+    .testimonial-avatar {
+      width: 108px;
+      height: 118px;
+      border-radius: 10px;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .testimonial-avatar svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .testimonial-content blockquote {
+      font-size: 0.96rem;
+      color: #e6e9f0;
+      line-height: 1.42;
+      margin-bottom: 10px;
+      font-weight: 400;
+    }
+
+    .testimonial-author {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text-primary);
+    }
+
+    /* ==========================================================================
+       7. RODAPÉ COMPLETO (#contato)
+       ========================================================================== */
+    .site-footer {
+      background: #070709;
+      padding: 42px 0 38px;
+      border-top: 1px solid rgba(255, 30, 39, 0.2);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.65fr 1.05fr 1.65fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .footer-logo img {
+      height: 82px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .footer-nav {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-nav a {
+      font-size: 0.9rem;
+      color: #d0d4df;
+    }
+
+    .footer-nav a:hover {
+      color: var(--red-neon);
+      transform: translateX(3px);
+    }
+
+    .footer-socials {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .social-icons-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .social-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--red-primary);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 12px rgba(229, 9, 20, 0.4);
+      transition: var(--transition-default);
+    }
+
+    .social-circle:hover {
+      transform: translateY(-3px) scale(1.08);
+      background: var(--red-neon);
+      box-shadow: 0 0 18px rgba(255, 30, 39, 0.7);
+    }
+
+    .social-circle svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .instagram-handle-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.88rem;
+      color: #d8dce6;
+    }
+
+    .instagram-handle-link:hover {
+      color: var(--red-neon);
+    }
+
+    .footer-contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .footer-address {
+      font-size: 0.9rem;
+      color: #d8dce6;
+      padding-bottom: 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-address strong,
+    .footer-meta-item strong {
+      color: var(--text-primary);
+      font-weight: 700;
+    }
+
+    .footer-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .footer-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.86rem;
+      color: #c8ccd8;
+      line-height: 1.35;
+    }
+
+    .footer-meta-divider {
+      width: 1px;
+      height: 32px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    /* ==========================================================================
+       8. BOTÃO FLUTUANTE WHATSAPP & ANIMAÇÕES SCROLL
+       ========================================================================== */
+    .whatsapp-float {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 1100;
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #2be070 0%, #1da851 100%);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 28px rgba(37, 211, 102, 0.5);
+      animation: pulseWhatsapp 2.4s infinite ease-in-out;
+      transition: var(--transition-default);
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-6px) scale(1.06);
+      box-shadow: 0 12px 34px rgba(37, 211, 102, 0.75);
+    }
+
+    .whatsapp-float svg {
+      width: 32px;
+      height: 32px;
+    }
+
+    @keyframes pulseWhatsapp {
+      0% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.65);
+      }
+      70% {
+        box-shadow: 0 0 0 16px rgba(37, 211, 102, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+      }
+    }
+
+    /* Modal de Vídeo Metodologia */
+    .video-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background: rgba(5, 5, 8, 0.86);
+      backdrop-filter: blur(12px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .video-modal-backdrop.open {
+      display: flex;
+    }
+
+    .video-modal-box {
+      width: 100%;
+      max-width: 680px;
+      background: #121318;
+      border: var(--border-neon);
+      box-shadow: var(--shadow-neon-hover);
+      border-radius: 16px;
+      padding: 28px;
+      position: relative;
+    }
+
+    .video-modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    /* Reveal Animations */
+    .reveal-on-scroll {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .js-enabled .reveal-on-scroll.pending {
+      opacity: 0;
+      transform: translateY(22px);
+    }
+
+    /* ==========================================================================
+       RESPONSIVIDADE (DESKTOP, TABLET & MOBILE SEM MENU HAMBÚRGUER)
+       ========================================================================== */
+    @media (max-width: 1080px) {
+      .programs-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .header-phone-text {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        min-height: 64px;
+        gap: 10px;
+      }
+
+      .brand-logo img {
+        height: 40px;
+      }
+
+      /* Sem menu hambúrguer: ocultação limpa dos links secundários no mobile */
+      .nav-links {
+        display: none;
+      }
+
+      .btn-fale-conosco {
+        padding: 9px 14px;
+        font-size: 0.74rem;
+      }
+
+      .hero-section {
+        padding-top: 64px;
+      }
+
+      .hero-bg-image {
+        width: 100%;
+        height: 55%;
+        top: auto;
+        bottom: 0;
+        opacity: 0.45;
+        mask-image: linear-gradient(to bottom, transparent 0%, black 35%);
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 35%);
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        padding: 36px 0 38px;
+      }
+
+      .hero-visual-spacer {
+        display: none;
+      }
+
+      .hero-stats-bar {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+      }
+
+      .stat-item {
+        padding-right: 10px;
+      }
+
+      .programs-grid,
+      .diferencial-grid,
+      .app-grid,
+      .testimonials-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .phones-showcase {
+        height: 260px;
+      }
+
+      .phone-mockup {
+        width: 160px;
+        height: 270px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. HEADER FIXO (GLASSMORPHISM - ZERO HAMBURGER MENU) -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-logo" aria-label="Studio Marco Lopes Premium - Início">
+        <img
+          src="assets/aistudio/Log_tipo_Premium_Studio_Marco_Lopes_8fa7e351.png"
+          alt="Logo Studio Marco Lopes Premium"
+          referrerpolicy="no-referrer"
+        />
+      </a>
+
+      <nav aria-label="Navegação Principal">
+        <ul class="nav-links">
+          <li><a href="#treinos">Treinos</a></li>
+          <li><a href="#diferencial">Diferencial</a></li>
+          <li><a href="#app">App Exclusivo</a></li>
+          <li><a href="#depoimentos">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-fale-conosco"
+        >
+          FALE CONOSCO
+        </a>
+
+        <a
+          href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="header-phone-box"
+          aria-label="WhatsApp (61) 99819-6191"
+        >
+          <svg class="whatsapp-header-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.359 5.016L2 22l5.141-1.344c1.484.813 3.172 1.25 4.89 1.25 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.828 14.125c-.25.703-1.453 1.344-2.016 1.422-.531.078-1.203.109-1.953-.125-.453-.141-1.047-.344-1.797-.672-3.156-1.359-5.219-4.547-5.375-4.766-.156-.203-1.281-1.703-1.281-3.25s.813-2.313 1.094-2.625c.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.141.141-.297.297-.125.594.172.297.766 1.266 1.641 2.047 1.125 1.016 2.078 1.328 2.375 1.484.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 1.984.953.281.141.469.219.547.344.078.125.078.719-.172 1.422z" />
+          </svg>
+          <div class="header-phone-text">
+            <span class="header-phone-number">(61) 99819-6191</span>
+            <span class="header-phone-hours">Seg a Sex: 06h às 21h</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. SEÇÃO HERO -->
+    <section class="hero-section">
+      <div class="hero-bg-Wrapper">
+        <img
+          src="assets/aistudio/hero_8a2ab90c.jpg"
+          alt="Personal Trainer Marco Lopes em estúdio premium"
+          class="hero-bg-image"
+          referrerpolicy="no-referrer"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal-on-scroll">
+          <h1 class="hero-headline">
+            SUA JORNADA<br />DE <span class="highlight">EVOLUÇÃO</span><br />COMEÇA AQUI
+          </h1>
+          <p class="hero-subheadline">
+            Orientação técnica e segura em Formosa com o Personal Trainer Marco Lopes (CREF 014194/GO)
+          </p>
+
+          <div class="hero-cta-group">
+            <a
+              href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary-red"
+            >
+              <span>Agendar Aula Experimental</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <button
+              type="button"
+              class="btn-secondary-glass"
+              id="openVideoModalBtn"
+            >
+              Assista ao Vídeo
+            </button>
+          </div>
+
+          <div class="hero-stats-bar">
+            <div class="stat-item">
+              <div class="stat-value red">1.450+</div>
+              <div class="stat-label">Treinos aplicados
+em Formosa</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value white">Até <span class="stat-accent">4</span></div>
+              <div class="stat-label">Alunos por horário
+(zero filas)</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value red">100%</div>
+              <div class="stat-label">Correção postural
+a cada repetição</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-spacer" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 3. SEÇÃO NOSSOS PROGRAMAS (#treinos) -->
+    <section class="section-programas" id="treinos">
+      <div class="container">
+        <div class="section-header-row reveal-on-scroll">
+          <h2 class="section-title">Nossos Programas</h2>
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="section-action-link"
+          >
+            <span>Ver todos os programas</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="programs-grid">
+          <!-- Card 1 -->
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="program-card reveal-on-scroll"
+          >
+            <svg class="program-card-media" viewBox="115 954 340 182" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Força e Hipertrofia">
+              <image href="assets/aistudio/Gemini_Generated_Image_jsthycjsthycjsth_7df4dee0.jpg" width="1696" height="2528" />
+            </svg>
+            <div class="program-card-overlay"></div>
+            <div class="program-card-body">
+              <h3 class="program-card-title">Força &amp; Hipertrofia</h3>
+              <p class="program-card-subtitle">Ganho de massa e força</p>
+            </div>
+          </a>
+
+          <!-- Card 2 -->
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="program-card reveal-on-scroll"
+          >
+            <svg class="program-card-media" viewBox="492 954 340 182" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Emagrecimento">
+              <image href="assets/aistudio/Gemini_Generated_Image_jsthycjsthycjsth_7df4dee0.jpg" width="1696" height="2528" />
+            </svg>
+            <div class="program-card-overlay"></div>
+            <div class="program-card-body">
+              <h3 class="program-card-title">Emagrecimento</h3>
+              <p class="program-card-subtitle">Queima de gordura e definição</p>
+            </div>
+          </a>
+
+          <!-- Card 3 -->
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="program-card reveal-on-scroll"
+          >
+            <svg class="program-card-media" viewBox="866 954 340 182" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Consultoria">
+              <image href="assets/aistudio/Gemini_Generated_Image_jsthycjsthycjsth_7df4dee0.jpg" width="1696" height="2528" />
+            </svg>
+            <div class="program-card-overlay"></div>
+            <div class="program-card-body">
+              <h3 class="program-card-title">Consultoria</h3>
+              <p class="program-card-subtitle">Treino on-line e presencial</p>
+            </div>
+          </a>
+
+          <!-- Card 4 -->
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="program-card reveal-on-scroll"
+          >
+            <svg class="program-card-media" viewBox="1240 954 340 182" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Programa 60+">
+              <image href="assets/aistudio/Gemini_Generated_Image_jsthycjsthycjsth_7df4dee0.jpg" width="1696" height="2528" />
+            </svg>
+            <div class="program-card-overlay"></div>
+            <div class="program-card-body">
+              <h3 class="program-card-title">Programa 60+</h3>
+              <p class="program-card-subtitle">Referência em longevidade ativa</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FAIXA DIFERENCIAL ÚNICO (#diferencial) -->
+    <section class="section-diferencial" id="diferencial">
+      <div class="container">
+        <p class="diferencial-kicker reveal-on-scroll">DIFERENCIAL ÚNICO</p>
+
+        <div class="diferencial-grid">
+          <!-- Bloco 1 -->
+          <div class="diferencial-block reveal-on-scroll">
+            <div class="diferencial-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L2 7l10 5 10-5-10-5zm0 7.5l-6-3 6-3 6 3-6 3zm0 2.5l-7-3.5V14c0 3.87 3.13 7 7 7s7-3.13 7-7V8.5L12 12zm4 4.5h-2.5V19h-3v-2.5H8v-3h2.5V11h3v2.5H16v3z"/>
+              </svg>
+            </div>
+            <div class="diferencial-text">
+              <h3>CREF 014194/GO</h3>
+              <p>Orientação técnica e segura</p>
+            </div>
+          </div>
+
+          <!-- Bloco 2 -->
+          <div class="diferencial-block reveal-on-scroll">
+            <div class="diferencial-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/>
+              </svg>
+            </div>
+            <div class="diferencial-text">
+              <h3>Até 4 Alunos</h3>
+              <p>Por horário, atendimento personalizado sem filas</p>
+            </div>
+          </div>
+
+          <!-- Bloco 3 -->
+          <div class="diferencial-block reveal-on-scroll">
+            <div class="diferencial-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2zm-2 3h2v2h-2v-2zm0 4h2v2h-2v-2zm0-8h2v2h-2V8z"/>
+              </svg>
+            </div>
+            <div class="diferencial-text">
+              <h3>100% Correção</h3>
+              <p>Acompanhamento postural a cada repetição</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SEÇÃO APP EXCLUSIVO (#app) -->
+    <section class="section-app" id="app">
+      <div class="container app-grid">
+        <div class="phones-showcase reveal-on-scroll">
+          <div class="phone-mockup phone-left">
+            <div class="phone-screen">
+              <div class="phone-notch"></div>
+              <img
+                src="assets/aistudio/Log_tipo_Premium_Studio_Marco_Lopes_8fa7e351.png"
+                alt="App Studio Marco Lopes Premium"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+          <div class="phone-mockup phone-right">
+            <div class="phone-screen">
+              <div class="phone-notch"></div>
+              <img
+                src="assets/aistudio/Log_tipo_Premium_Studio_Marco_Lopes_8fa7e351.png"
+                alt="App do Aluno Studio Marco Lopes Premium"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="app-copy reveal-on-scroll">
+          <p class="app-kicker">App Exclusivo</p>
+          <h2 class="app-title">App do Aluno</h2>
+          <p class="app-description">
+            Fichas &amp; evolução no celular • Treinos, dietas e evolução no bolso
+          </p>
+
+          <div class="store-buttons">
+            <a
+              href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="store-badge"
+            >
+              <svg viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.86-1.01 2.98 1.08.08 2.16-.54 2.83-1.35"/>
+              </svg>
+              <span class="store-badge-text">
+                <span class="store-badge-small">Download on the</span>
+                <span class="store-badge-large">App Store</span>
+              </span>
+            </a>
+
+            <a
+              href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="store-badge"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#00d2ff" d="M3.61 1.814L13.793 12 3.61 22.186a1.96 1.96 0 0 1-.61-1.43V3.244c0-.56.23-1.06.61-1.43z"/>
+                <path fill="#00f076" d="M17.218 8.575L5.255 1.66a1.69 1.69 0 0 0-1.645.154L13.793 12l3.425-3.425z"/>
+                <path fill="#ff3a44" d="M3.61 22.186a1.69 1.69 0 0 0 1.645.154l11.963-6.915L13.793 12 3.61 22.186z"/>
+                <path fill="#ffcb00" d="M20.996 10.758l-3.778-2.183L13.793 12l3.425 3.425 3.778-2.183c.672-.388.672-2.096 0-2.484z"/>
+              </svg>
+              <span class="store-badge-text">
+                <span class="store-badge-small">GET IT ON</span>
+                <span class="store-badge-large">Google Play</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SEÇÃO RESULTADOS REAIS (#depoimentos) -->
+    <section class="section-depoimentos" id="depoimentos">
+      <div class="container">
+        <div class="section-header-row reveal-on-scroll">
+          <h2 class="section-title">Resultados Reais</h2>
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="section-action-link"
+          >
+            <span>Ver mais relatos</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Card 1 -->
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-avatar">
+              <svg viewBox="132 2068 150 176" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Foto de João M.">
+                <image href="assets/aistudio/Gemini_Generated_Image_jsthycjsthycjsth_7df4dee0.jpg" width="1696" height="2528" />
+              </svg>
+            </div>
+            <div class="testimonial-content">
+              <blockquote>"O melhor estúdio de Formosa, foco total no aluno!"</blockquote>
+              <p class="testimonial-author">- João M.</p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-avatar">
+              <svg viewBox="634 2068 150 176" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Foto de Maria S.">
+                <image href="assets/aistudio/Gemini_Generated_Image_jsthycjsthycjsth_7df4dee0.jpg" width="1696" height="2528" />
+              </svg>
+            </div>
+            <div class="testimonial-content">
+              <blockquote>"Profissionais atenciosos e treino de altíssima qualidade."</blockquote>
+              <p class="testimonial-author">- Maria S.</p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-avatar">
+              <svg viewBox="1137 2068 150 176" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Foto de Lucas R.">
+                <image href="assets/aistudio/Gemini_Generated_Image_jsthycjsthycjsth_7df4dee0.jpg" width="1696" height="2528" />
+              </svg>
+            </div>
+            <div class="testimonial-content">
+              <blockquote>"Resultados visíveis e sem enrolação, recomendo muito!"</blockquote>
+              <p class="testimonial-author">- Lucas R.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. RODAPÉ COMPLETO (#contato) -->
+  <footer class="site-footer" id="contato">
+    <div class="container footer-grid">
+      <!-- Coluna 1: Logo -->
+      <div class="footer-logo">
+        <a href="#topo" aria-label="Studio Marco Lopes Premium">
+          <img
+            src="assets/aistudio/Log_tipo_Premium_Studio_Marco_Lopes_8fa7e351.png"
+            alt="STUDIO MARCO LOPES PREMIUM"
+            referrerpolicy="no-referrer"
+          />
+        </a>
+      </div>
+
+      <!-- Coluna 2: Links verticais -->
+      <ul class="footer-nav">
+        <li><a href="#treinos">Treinos</a></li>
+        <li><a href="#diferencial">Diferencial</a></li>
+        <li><a href="#app">App Exclusivo</a></li>
+        <li><a href="#depoimentos">Sobre</a></li>
+      </ul>
+
+      <!-- Coluna 3: Ícones sociais vermelhos circulares + Instagram -->
+      <div class="footer-socials">
+        <div class="social-icons-row">
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-circle"
+            aria-label="Facebook Studio Marco Lopes"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+            </svg>
+          </a>
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-circle"
+            aria-label="Twitter Studio Marco Lopes"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+            </svg>
+          </a>
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-circle"
+            aria-label="YouTube Studio Marco Lopes"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M21.58 7.19c-.23-.86-.91-1.54-1.77-1.77C18.25 5 12 5 12 5s-6.25 0-7.81.42c-.86.23-1.54.91-1.77 1.77C2 8.75 2 12 2 12s0 3.25.42 4.81c.23.86.91 1.54 1.77 1.77C5.75 19 12 19 12 19s6.25 0 7.81-.42c.86-.23 1.54-.91 1.77-1.77C22 15.25 22 12 22 12s0-3.25-.42-4.81zM10 15V9l5.2 3-5.2 3z"/>
+            </svg>
+          </a>
+        </div>
+
+        <a
+          href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="instagram-handle-link"
+        >
+          <span class="social-circle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+            </svg>
+          </span>
+          <span>@marcolopes_personal_trainer</span>
+        </a>
+      </div>
+
+      <!-- Coluna 4: Endereço, Telefone e Horário -->
+      <div class="footer-contact-info">
+        <p class="footer-address">
+          <strong>Endereço:</strong> R. E - Parque da Colina, Formosa - GO, 73808-165
+        </p>
+        <div class="footer-meta-row">
+          <a
+            href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-meta-item"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="#e50914" aria-hidden="true">
+              <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+            </svg>
+            <span>
+              <strong>Telefone:</strong><br />
+              (61) 99819-6191
+            </span>
+          </a>
+
+          <div class="footer-meta-divider" aria-hidden="true"></div>
+
+          <div class="footer-meta-item">
+            <span>
+              <strong>Horário de funcionamento:</strong><br />
+              Seg a Sex das 06:00 às 21:00
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 8. BOTÃO FLUTUANTE WHATSAPP -->
+  <a
+    href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Falar com Marco Lopes no WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.359 5.016L2 22l5.141-1.344c1.484.813 3.172 1.25 4.89 1.25 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.828 14.125c-.25.703-1.453 1.344-2.016 1.422-.531.078-1.203.109-1.953-.125-.453-.141-1.047-.344-1.797-.672-3.156-1.359-5.219-4.547-5.375-4.766-.156-.203-1.281-1.703-1.281-3.25s.813-2.313 1.094-2.625c.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.141.141-.297.297-.125.594.172.297.766 1.266 1.641 2.047 1.125 1.016 2.078 1.328 2.375 1.484.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 1.984.953.281.141.469.219.547.344.078.125.078.719-.172 1.422z"/>
+    </svg>
+  </a>
+
+  <!-- MODAL APRESENTAÇÃO METODOLOGIA -->
+  <div class="video-modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="video-modal-box">
+      <button type="button" class="video-modal-close" id="closeVideoModalBtn" aria-label="Fechar modal">✕</button>
+      <h3 id="videoModalTitle" style="font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.4rem; margin-bottom: 10px;">
+        Metodologia Studio Marco Lopes Premium
+      </h3>
+      <p style="color: #a0a4b0; font-size: 0.95rem; margin-bottom: 20px;">
+        Atendimento em grupos reduzidos de até 4 alunos por horário com 100% de correção postural a cada repetição em Formosa - GO (CREF 014194/GO).
+      </p>
+      <a
+        href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-primary-red"
+      >
+        <span>Agendar Aula Experimental no WhatsApp</span>
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- VANILLA JAVASCRIPT -->
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-enabled');
+
+      // Header scroll shadow
+      const header = document.getElementById('topo');
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 24) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      }, { passive: true });
+
+      // IntersectionObserver reveal animations
+      const revealEls = document.querySelectorAll('.reveal-on-scroll');
+      if ('IntersectionObserver' in window) {
+        revealEls.forEach(function (el) {
+          el.classList.add('pending');
+        });
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('pending');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+
+      // Modal Assista ao Vídeo
+      const openBtn = document.getElementById('openVideoModalBtn');
+      const closeBtn = document.getElementById('closeVideoModalBtn');
+      const modal = document.getElementById('videoModal');
+
+      if (openBtn && modal && closeBtn) {
+        openBtn.addEventListener('click', function () {
+          modal.classList.add('open');
+        });
+        closeBtn.addEventListener('click', function () {
+          modal.classList.remove('open');
+        });
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) {
+            modal.classList.remove('open');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
