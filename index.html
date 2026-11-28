@@ -182,6 +182,99 @@
       box-shadow: 0 6px 24px rgba(255, 30, 39, 0.65);
     }
 
+    .btn-app-aluno {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(217, 30, 42, 0.12);
+      border: 1px solid rgba(217, 30, 42, 0.7);
+      color: #ffffff;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      box-shadow: 0 0 16px rgba(217, 30, 42, 0.3);
+      white-space: nowrap;
+      transition: var(--transition-default);
+    }
+
+    .btn-app-aluno:hover {
+      background: #d91e2a;
+      color: #ffffff;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(217, 30, 42, 0.6);
+    }
+
+    .btn-app-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #39ff14;
+      box-shadow: 0 0 8px #39ff14;
+      animation: pulseAppDot 2s infinite ease-in-out;
+    }
+
+    @keyframes pulseAppDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.75); }
+    }
+
+    .app-feature-pills {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .app-feature-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(22, 23, 28, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 0.86rem;
+      color: #e5e7eb;
+      transition: var(--transition-default);
+    }
+
+    .app-feature-pill:hover {
+      border-color: rgba(217, 30, 42, 0.5);
+      background: rgba(30, 20, 24, 0.9);
+      transform: translateY(-2px);
+    }
+
+    .app-feature-icon {
+      font-size: 1.15rem;
+      flex-shrink: 0;
+    }
+
+    .btn-webapp-direct {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(180deg, #ff1e27 0%, #d91e2a 100%);
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.03em;
+      padding: 14px 28px;
+      border-radius: 10px;
+      box-shadow: 0 0 24px rgba(229, 9, 20, 0.45);
+      transition: var(--transition-default);
+    }
+
+    .btn-webapp-direct:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 8px 30px rgba(255, 30, 39, 0.65);
+    }
+
     .header-phone-box {
       display: flex;
       align-items: center;
@@ -1267,6 +1360,17 @@
 
       <div class="header-actions">
         <a
+          href="../app-treino/index.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-app-aluno"
+          title="Acessar WebApp do Aluno Studio Marco Lopes"
+        >
+          <span class="btn-app-dot"></span>
+          <span>ÁREA DO ALUNO</span>
+        </a>
+
+        <a
           href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
           target="_blank"
           rel="noopener noreferrer"
@@ -1500,68 +1604,99 @@ a cada repetição</div>
       <div class="container app-grid">
         <div class="phones-showcase reveal-on-scroll">
           <div class="phone-mockup phone-left">
-            <div class="phone-screen">
+            <div class="phone-screen" style="padding: 0; background: #131313;">
               <div class="phone-notch"></div>
               <img
-                src="assets/aistudio/Log_tipo_Premium_Studio_Marco_Lopes_8fa7e351.png"
-                alt="App Studio Marco Lopes Premium"
-                referrerpolicy="no-referrer"
+                src="assets/preview-app-aluno.png"
+                alt="App Studio Marco Lopes Premium - Ficha e Treino Ativo"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: top center; border-radius: 22px;"
               />
             </div>
           </div>
           <div class="phone-mockup phone-right">
-            <div class="phone-screen">
+            <div class="phone-screen" style="padding: 0; background: #131313;">
               <div class="phone-notch"></div>
               <img
-                src="assets/aistudio/Log_tipo_Premium_Studio_Marco_Lopes_8fa7e351.png"
-                alt="App do Aluno Studio Marco Lopes Premium"
-                referrerpolicy="no-referrer"
+                src="assets/preview-app-aluno.png"
+                alt="App do Aluno Studio Marco Lopes Premium - Métricas e IA"
+                style="width: 100%; height: 100%; object-fit: cover; object-position: center bottom; border-radius: 22px;"
               />
             </div>
           </div>
         </div>
 
         <div class="app-copy reveal-on-scroll">
-          <p class="app-kicker">App Exclusivo</p>
-          <h2 class="app-title">App do Aluno</h2>
+          <p class="app-kicker">TECNOLOGIA EXCLUSIVA · PWA WEBAPP</p>
+          <h2 class="app-title">App do Aluno &amp; Treinador IA</h2>
           <p class="app-description">
-            Fichas &amp; evolução no celular • Treinos, dietas e evolução no bolso
+            Fichas dinâmicas, controle de sobrecarga e acompanhamento biomecânico na palma da mão. Tecnologia Web Progressiva (PWA): não precisa baixar na loja nem ocupar memória do seu celular.
           </p>
 
-          <div class="store-buttons">
+          <div class="app-feature-pills">
+            <div class="app-feature-pill">
+              <span class="app-feature-icon">⚡</span>
+              <div>
+                <strong style="color: #fff; font-size: 0.85rem; display: block;">26 GIFs Biomecânicos</strong>
+                <span style="font-size: 0.76rem; color: #9ca3af;">Postura e cadência corretas</span>
+              </div>
+            </div>
+
+            <div class="app-feature-pill">
+              <span class="app-feature-icon">⏱️</span>
+              <div>
+                <strong style="color: #fff; font-size: 0.85rem; display: block;">Timer Circular Tátil</strong>
+                <span style="font-size: 0.76rem; color: #9ca3af;">Descanso exato entre séries</span>
+              </div>
+            </div>
+
+            <div class="app-feature-pill">
+              <span class="app-feature-icon">🤖</span>
+              <div>
+                <strong style="color: #fff; font-size: 0.85rem; display: block;">Marco Lopes IA</strong>
+                <span style="font-size: 0.76rem; color: #9ca3af;">Dúvidas e macros via Gemini</span>
+              </div>
+            </div>
+
+            <div class="app-feature-pill">
+              <span class="app-feature-icon">📊</span>
+              <div>
+                <strong style="color: #fff; font-size: 0.85rem; display: block;">Evolução &amp; Body Map</strong>
+                <span style="font-size: 0.76rem; color: #9ca3af;">Sobrecarga e mapa muscular</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 14px;">
             <a
-              href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+              href="../app-treino/index.html"
               target="_blank"
               rel="noopener noreferrer"
-              class="store-badge"
+              class="btn-webapp-direct"
             >
-              <svg viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true">
-                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.86-1.01 2.98 1.08.08 2.16-.54 2.83-1.35"/>
-              </svg>
-              <span class="store-badge-text">
-                <span class="store-badge-small">Download on the</span>
-                <span class="store-badge-large">App Store</span>
-              </span>
+              <span>🚀 Abrir WebApp do Aluno</span>
+              <span style="font-size: 1.1rem;">➔</span>
             </a>
 
             <a
-              href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental."
+              href="https://wa.me/5561998196191?text=Ol%C3%A1%20Marco%20Lopes!%20Quero%20agendar%20minha%20Aula%20Experimental%20e%20conhecer%20o%20App."
               target="_blank"
               rel="noopener noreferrer"
               class="store-badge"
+              style="padding: 13px 20px; border-color: rgba(37, 211, 102, 0.45); background: rgba(37, 211, 102, 0.08);"
             >
-              <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path fill="#00d2ff" d="M3.61 1.814L13.793 12 3.61 22.186a1.96 1.96 0 0 1-.61-1.43V3.244c0-.56.23-1.06.61-1.43z"/>
-                <path fill="#00f076" d="M17.218 8.575L5.255 1.66a1.69 1.69 0 0 0-1.645.154L13.793 12l3.425-3.425z"/>
-                <path fill="#ff3a44" d="M3.61 22.186a1.69 1.69 0 0 0 1.645.154l11.963-6.915L13.793 12 3.61 22.186z"/>
-                <path fill="#ffcb00" d="M20.996 10.758l-3.778-2.183L13.793 12l3.425 3.425 3.778-2.183c.672-.388.672-2.096 0-2.484z"/>
+              <svg viewBox="0 0 24 24" fill="#25d366" aria-hidden="true" style="width: 22px; height: 22px;">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.359 5.016L2 22l5.141-1.344c1.484.813 3.172 1.25 4.89 1.25 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.828 14.125c-.25.703-1.453 1.344-2.016 1.422-.531.078-1.203.109-1.953-.125-.453-.141-1.047-.344-1.797-.672-3.156-1.359-5.219-4.547-5.375-4.766-.156-.203-1.281-1.703-1.281-3.25s.813-2.313 1.094-2.625c.281-.313.625-.391.828-.391.203 0 .406.016.594.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.141.141-.297.297-.125.594.172.297.766 1.266 1.641 2.047 1.125 1.016 2.078 1.328 2.375 1.484.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.156.266.094 1.703.813 1.984.953.281.141.469.219.547.344.078.125.078.719-.172 1.422z" />
               </svg>
               <span class="store-badge-text">
-                <span class="store-badge-small">GET IT ON</span>
-                <span class="store-badge-large">Google Play</span>
+                <span class="store-badge-small" style="color: #25d366; font-weight: 700;">WHATSAPP OFICIAL</span>
+                <span class="store-badge-large" style="font-size: 0.85rem; font-weight: 700;">Agendar Avaliação</span>
               </span>
             </a>
           </div>
+
+          <p style="font-size: 0.76rem; color: #6b7280; display: flex; align-items: center; gap: 6px;">
+            <span>🔒</span> Acesso exclusivo para alunos do Studio Marco Lopes • Sincronização em nuvem
+          </p>
         </div>
       </div>
     </section>
