@@ -138,8 +138,19 @@ export default function StudioLandingPage() {
             ))}
           </nav>
 
-          {/* Direita: Botão vermelho FALE CONOSCO + Ícone WhatsApp verde + Telefone e Horário */}
-          <div className="flex items-center gap-3 sm:gap-4 shrink-0">
+          {/* Direita: Botão Área do Aluno + Botão vermelho FALE CONOSCO + Ícone WhatsApp verde + Telefone e Horário */}
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            {/* Botão de Destaque: ÁREA DO ALUNO */}
+            <a
+              href="https://alunostudiomarcolopes.vercel.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 sm:py-2.5 rounded-[7px] border border-[#d91e2a]/70 bg-[#d91e2a]/15 hover:bg-[#d91e2a]/30 text-[#ff4d5a] hover:text-white font-[family-name:var(--font-montserrat)] font-extrabold text-[11px] sm:text-[12.5px] tracking-[0.03em] uppercase shadow-[0_0_14px_rgba(217,30,42,0.35)] hover:shadow-[0_0_24px_rgba(217,30,42,0.65)] hover:-translate-y-0.5 transition-all duration-300 whitespace-nowrap shrink-0 group"
+            >
+              <span>ÁREA DO ALUNO</span>
+              <span className="w-2 h-2 rounded-full bg-[#d91e2a] shadow-[0_0_6px_#d91e2a] group-hover:scale-125 transition-transform animate-pulse" />
+            </a>
+
             <a
               href={OFFICIAL_WHATSAPP_URL}
               target="_blank"
@@ -419,116 +430,122 @@ export default function StudioLandingPage() {
         >
           <div className="max-w-[1240px] mx-auto px-4 sm:px-6">
             <div className="grid grid-cols-1 lg:grid-cols-12 items-center gap-8">
-              {/* Esquerda: 2 smartphones inclinados em 3D exibindo a tela preta com a logo */}
-              <div className="lg:col-span-5 flex items-center justify-center h-[290px] sm:h-[310px]">
+              {/* Esquerda: 2 smartphones inclinados em 3D exibindo a tela do WebApp */}
+              <div className="lg:col-span-5 flex items-center justify-center h-[310px] sm:h-[340px]">
                 <div className="relative flex items-center justify-center group">
                   {/* Smartphone Esquerdo */}
-                  <div className="relative w-[168px] sm:w-[192px] h-[290px] sm:h-[326px] rounded-[30px] p-[5px] bg-gradient-to-br from-[#b8bec9] via-[#3a3f4b] to-[#7c828f] border-l-[4px] border-l-[#d6dbe6] shadow-[-8px_20px_44px_rgba(0,0,0,0.92),0_0_28px_rgba(229,9,20,0.28)] -rotate-[13deg] translate-x-4 translate-y-2 transition-all duration-300 group-hover:-translate-y-1 group-hover:-rotate-[15deg]">
-                    <div className="w-full h-full rounded-[25px] bg-[radial-gradient(circle_at_50%_50%,rgba(229,9,20,0.22)_0%,#050507_70%)] border border-white/15 relative flex flex-col items-center justify-center p-4 overflow-hidden">
-                      <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-14 h-3.5 rounded-full bg-black border border-white/10" />
+                  <div className="relative w-[172px] sm:w-[196px] h-[300px] sm:h-[338px] rounded-[30px] p-[5px] bg-gradient-to-br from-[#b8bec9] via-[#3a3f4b] to-[#7c828f] border-l-[4px] border-l-[#d6dbe6] shadow-[-8px_20px_44px_rgba(0,0,0,0.92),0_0_28px_rgba(229,9,20,0.28)] -rotate-[13deg] translate-x-4 translate-y-2 transition-all duration-300 group-hover:-translate-y-1 group-hover:-rotate-[15deg]">
+                    <div className="w-full h-full rounded-[25px] bg-[#131313] border border-white/15 relative overflow-hidden">
+                      <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-14 h-3.5 rounded-full bg-black z-20 border border-white/10" />
                       <Image
-                        src="/assets/aistudio/Log_tipo_Premium_Studio_Marco_Lopes_8fa7e351.png"
-                        alt="Tela do App Studio Marco Lopes Premium"
-                        width={220}
-                        height={90}
+                        src="/assets/preview-app-aluno.png"
+                        alt="Tela do App Studio Marco Lopes Premium - Treino Ativo"
+                        width={390}
+                        height={844}
                         referrerPolicy="no-referrer"
-                        className="w-[92%] h-auto object-contain drop-shadow-[0_4px_16px_rgba(229,9,20,0.45)]"
+                        className="w-full h-full object-cover object-top"
                       />
                     </div>
                   </div>
 
                   {/* Smartphone Direito */}
-                  <div className="relative z-10 w-[168px] sm:w-[192px] h-[290px] sm:h-[326px] rounded-[30px] p-[5px] bg-gradient-to-br from-[#b8bec9] via-[#3a3f4b] to-[#7c828f] border-r-[4px] border-r-[#d6dbe6] shadow-[8px_22px_50px_rgba(0,0,0,0.95),0_0_28px_rgba(229,9,20,0.3)] rotate-[9deg] -translate-x-3 translate-y-4 transition-all duration-300 group-hover:translate-y-0 group-hover:rotate-[11deg]">
-                    <div className="w-full h-full rounded-[25px] bg-[radial-gradient(circle_at_50%_50%,rgba(229,9,20,0.22)_0%,#050507_70%)] border border-white/15 relative flex flex-col items-center justify-center p-4 overflow-hidden">
-                      <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-14 h-3.5 rounded-full bg-black border border-white/10" />
+                  <div className="relative z-10 w-[172px] sm:w-[196px] h-[300px] sm:h-[338px] rounded-[30px] p-[5px] bg-gradient-to-br from-[#b8bec9] via-[#3a3f4b] to-[#7c828f] border-r-[4px] border-r-[#d6dbe6] shadow-[8px_22px_50px_rgba(0,0,0,0.95),0_0_28px_rgba(229,9,20,0.3)] rotate-[9deg] -translate-x-3 translate-y-4 transition-all duration-300 group-hover:translate-y-0 group-hover:rotate-[11deg]">
+                    <div className="w-full h-full rounded-[25px] bg-[#131313] border border-white/15 relative overflow-hidden">
+                      <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-14 h-3.5 rounded-full bg-black z-20 border border-white/10" />
                       <Image
-                        src="/assets/aistudio/Log_tipo_Premium_Studio_Marco_Lopes_8fa7e351.png"
-                        alt="App do Aluno Studio Marco Lopes Premium"
-                        width={220}
-                        height={90}
+                        src="/assets/preview-app-aluno.png"
+                        alt="App do Aluno Studio Marco Lopes Premium - Métricas e IA"
+                        width={390}
+                        height={844}
                         referrerPolicy="no-referrer"
-                        className="w-[92%] h-auto object-contain drop-shadow-[0_4px_16px_rgba(229,9,20,0.45)]"
+                        className="w-full h-full object-cover object-bottom"
                       />
                     </div>
                   </div>
                 </div>
               </div>
 
-              {/* Direita: Subtítulo, Título grande, descrição e 2 botões oficiais */}
-              <div className="lg:col-span-7 max-w-[580px]">
-                <p className="text-[19px] sm:text-[21px] font-medium text-[#b5b9c6] mb-1">
-                  App Exclusivo
+              {/* Direita: Subtítulo, Título grande, descrição e botões oficiais */}
+              <div className="lg:col-span-7 max-w-[620px]">
+                <p className="text-[14px] sm:text-[15px] font-bold text-[#ff3344] uppercase tracking-widest mb-1.5 flex items-center gap-2">
+                  <span className="w-2 h-2 rounded-full bg-[#d91e2a] animate-pulse" />
+                  TECNOLOGIA EXCLUSIVA · PWA WEBAPP
                 </p>
                 <h2 className="font-[family-name:var(--font-montserrat)] font-extrabold text-[32px] sm:text-[42px] text-white leading-[1.1] mb-3">
-                  App do Aluno
+                  App do Aluno &amp; Treinador IA
                 </h2>
-                <p className="text-[15.5px] sm:text-[16.5px] text-[#d5d9e3] mb-6">
-                  Fichas &amp; evolução no celular • Treinos, dietas e evolução no bolso
+                <p className="text-[15px] sm:text-[16px] text-[#c5c9d6] leading-relaxed mb-5">
+                  Fichas dinâmicas, controle de sobrecarga e acompanhamento biomecânico na palma da mão. Tecnologia Web Progressiva (PWA): não precisa baixar na loja nem ocupar memória do seu celular.
                 </p>
 
-                <div className="flex flex-wrap items-center gap-3.5">
+                {/* 4 Feature Badges */}
+                <div className="grid grid-cols-2 gap-2.5 sm:gap-3 mb-6">
+                  <div className="flex items-center gap-2.5 p-2.5 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#d91e2a]/50 transition-colors">
+                    <span className="text-[20px]">⚡</span>
+                    <div className="min-w-0">
+                      <strong className="block text-white text-[12.5px] sm:text-[13px] font-bold truncate">26 GIFs Biomecânicos</strong>
+                      <span className="text-[#9ca3af] text-[11px] block truncate">Postura e cadência corretas</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2.5 p-2.5 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#d91e2a]/50 transition-colors">
+                    <span className="text-[20px]">⏱️</span>
+                    <div className="min-w-0">
+                      <strong className="block text-white text-[12.5px] sm:text-[13px] font-bold truncate">Timer Circular Tátil</strong>
+                      <span className="text-[#9ca3af] text-[11px] block truncate">Descanso exato entre séries</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2.5 p-2.5 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#d91e2a]/50 transition-colors">
+                    <span className="text-[20px]">🤖</span>
+                    <div className="min-w-0">
+                      <strong className="block text-white text-[12.5px] sm:text-[13px] font-bold truncate">Marco Lopes IA</strong>
+                      <span className="text-[#9ca3af] text-[11px] block truncate">Dúvidas e macros via Gemini</span>
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2.5 p-2.5 rounded-xl bg-white/[0.04] border border-white/10 hover:border-[#d91e2a]/50 transition-colors">
+                    <span className="text-[20px]">📊</span>
+                    <div className="min-w-0">
+                      <strong className="block text-white text-[12.5px] sm:text-[13px] font-bold truncate">Evolução &amp; Body Map</strong>
+                      <span className="text-[#9ca3af] text-[11px] block truncate">Sobrecarga e mapa muscular</span>
+                    </div>
+                  </div>
+                </div>
+
+                {/* CTAs de Ação */}
+                <div className="flex flex-wrap items-center gap-3.5 mb-3">
                   <a
-                    href={OFFICIAL_WHATSAPP_URL}
+                    href="https://alunostudiomarcolopes.vercel.app"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[8px] bg-[#07080a] border border-white/35 hover:border-[#ff1e27] hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(229,9,20,0.35)] transition-all duration-300 whitespace-nowrap shrink-0"
+                    className="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-[10px] bg-gradient-to-r from-[#ff1e27] to-[#d91e2a] text-white font-[family-name:var(--font-montserrat)] font-extrabold text-[14.5px] sm:text-[15px] tracking-[0.03em] shadow-[0_0_24px_rgba(229,9,20,0.45)] hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(255,30,39,0.65)] transition-all duration-300"
                   >
-                    <svg
-                      className="w-6 h-6 text-white shrink-0"
-                      viewBox="0 0 24 24"
-                      fill="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-1.15 1.86-1.01 2.98 1.08.08 2.16-.54 2.83-1.35" />
-                    </svg>
-                    <span className="flex flex-col leading-tight">
-                      <span className="text-[10px] text-[#b7bbc7]">
-                        Download on the
-                      </span>
-                      <span className="font-[family-name:var(--font-montserrat)] font-bold text-[14.5px] text-white">
-                        App Store
-                      </span>
-                    </span>
+                    <span>🚀 Abrir WebApp do Aluno</span>
+                    <span className="text-[17px]">➔</span>
                   </a>
 
                   <a
                     href={OFFICIAL_WHATSAPP_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[8px] bg-[#07080a] border border-white/35 hover:border-[#ff1e27] hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(229,9,20,0.35)] transition-all duration-300 whitespace-nowrap shrink-0"
+                    className="inline-flex items-center gap-2.5 px-4 py-3 rounded-[10px] bg-[#07080a] border border-[#25d366]/40 hover:border-[#25d366] hover:-translate-y-1 hover:shadow-[0_0_20px_rgba(37,211,102,0.3)] transition-all duration-300 whitespace-nowrap shrink-0 text-[#25d366]"
                   >
-                    <svg
-                      className="w-6 h-6 shrink-0"
-                      viewBox="0 0 24 24"
-                      aria-hidden="true"
-                    >
-                      <path
-                        fill="#00d2ff"
-                        d="M3.61 1.814L13.793 12 3.61 22.186a1.96 1.96 0 0 1-.61-1.43V3.244c0-.56.23-1.06.61-1.43z"
-                      />
-                      <path
-                        fill="#00f076"
-                        d="M17.218 8.575L5.255 1.66a1.69 1.69 0 0 0-1.645.154L13.793 12l3.425-3.425z"
-                      />
-                      <path
-                        fill="#ff3a44"
-                        d="M3.61 22.186a1.69 1.69 0 0 0 1.645.154l11.963-6.915L13.793 12 3.61 22.186z"
-                      />
-                      <path
-                        fill="#ffcb00"
-                        d="M20.996 10.758l-3.778-2.183L13.793 12l3.425 3.425 3.778-2.183c.672-.388.672-2.096 0-2.484z"
-                      />
-                    </svg>
-                    <span className="flex flex-col leading-tight">
-                      <span className="text-[10px] text-[#b7bbc7] uppercase">
-                        GET IT ON
+                    <WhatsAppSvg className="w-5 h-5 text-[#25d366] shrink-0" />
+                    <span className="flex flex-col leading-tight text-left">
+                      <span className="text-[10px] text-[#25d366] font-bold uppercase tracking-wider">
+                        WHATSAPP OFICIAL
                       </span>
-                      <span className="font-[family-name:var(--font-montserrat)] font-bold text-[14.5px] text-white">
-                        Google Play
+                      <span className="font-[family-name:var(--font-montserrat)] font-bold text-[13.5px] text-white">
+                        Agendar Avaliação
                       </span>
                     </span>
                   </a>
                 </div>
+
+                <p className="text-[12px] text-[#6b7280] flex items-center gap-1.5">
+                  <span>🔒</span> Acesso exclusivo para alunos do Studio Marco Lopes • Sincronização em nuvem
+                </p>
               </div>
             </div>
           </div>
